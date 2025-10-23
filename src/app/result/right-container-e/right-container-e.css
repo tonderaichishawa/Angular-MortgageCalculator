@@ -1,0 +1,29 @@
+.right-container-e {
+    background-color: #133040;
+     height: 92%;
+    border-radius: 0 0 0 60px;
+    display: flex;
+    justify-content : center;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px 40px;
+
+}
+.heading {
+    font-family: 'PlusBold';
+    font-size: 16px;
+    color : white;   
+}
+.text {
+    font-family: 'PlusMedium';
+    font-size: 12px;
+    color: #95AFBE;
+    margin-top: 10px;
+}
+
+@media only screen and (max-width: 540px){
+    .right-container-e{
+        border-radius: 0;
+        height: 100%;
+    }
+}

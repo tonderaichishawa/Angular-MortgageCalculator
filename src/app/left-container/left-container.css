@@ -1,0 +1,211 @@
+.left-container{
+    padding: 20px;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.left-container .header h2{
+    font-family: 'PlusBold';
+    font-size: 20px;
+    color: #133040;
+}
+.left-container .header .clear{
+    text-decoration: underline;
+    font-family: 'PlusMedium';
+    font-size: 14px;
+    color: #95AFBE;
+    cursor: pointer;
+    transition: transform 0.5s ease-in-out;
+} 
+.left-container .header .clear:hover{
+    transform: scale(1.05);
+}
+.content{
+    width: 100%;
+}
+.label-basic {
+    font-family: 'PlusMedium';
+    font-size: 14px;
+    color: #95AFBE;
+    margin-top: 20px;
+}
+.amount {
+    margin-top: 20px;
+    width: 100%; 
+    display: block;
+}
+.amount input, .details input, .mortgage-Type .radio-label {
+    height: 25px;
+}
+.amount input  {
+    width: 83%;
+    border: 1px solid #D3E2E8;
+    border-radius: 4px;
+    padding: 2%;
+    font-family: 'PlusMedium';
+    font-size: 14px;
+    color: #133040;
+    margin-top: 8px;
+    padding-left: 15%;
+}   
+.details { 
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+.details input  {
+    width: 92%;    
+    border: 1px solid #D3E2E8;
+    border-radius: 4px; 
+    padding: 4%;
+    font-family: 'PlusMedium';
+    font-size: 14px;
+    color: #133040;
+    margin-top: 8px;
+}   
+.mortgage-type {
+    margin-top: 20px;
+    width: 100%;
+}
+.mortgage-type .radio-label input{
+    margin: 0 10px 0 30px;
+}
+.mortgage-type .radio-label {
+    display: flex;
+    align-items: center;
+    font-family: 'PlusBold';
+    font-size: 14px;
+    color: black;
+    margin-top : 10px;
+    width: 94%;  
+    cursor: pointer;
+    border-radius: 4px; 
+    padding: 3% 3%; 
+
+}   
+.no { 
+    border: 1px solid #d5d7d7;
+}
+.no:has(input:checked) { 
+    border-color: #D9DB30;
+    background-color: rgba(217, 219, 48, 0.3);
+    color: #133040;
+}
+.no input[type='radio']:checked {
+    accent-color: #D9db30;
+}
+.helper{    
+    position: relative;
+}
+.helper input:focus + .ma {
+    left: 1px;
+    border-radius: 3px;
+}
+.helper input:focus + .mt {
+    right: -1px;   
+}
+.helper input:focus + span{
+    background-color: #D9DB30;
+    color: #133040;
+}
+.helper input:focus {
+    border-color: #D9DB30;
+    color: black;
+    background-color: white;
+
+}
+.calculate-btn {
+    display: flex;
+    align-items: center; 
+    justify-content: center;
+    gap: 10px;
+    border: none;
+    width: 75%;
+    height: 40px;
+    background-color: #D9DB30;
+    border-radius: 8px;
+    font-family: 'PlusBold';
+    font-size: 14px;
+    color: #133040;
+    margin-top: 30px;
+    cursor: pointer; 
+    transition: transform 0.2s ease-in-out;
+}
+.calculate-btn:hover{
+    transform: scale(1.01);
+
+}
+.mt {
+    right: -1px;
+}
+
+.mt, .ma {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    display : flex;
+    justify-content: center;
+    margin-top: 4px;
+    align-items: center;
+    font-family: 'PlusBold';
+    font-size: 14px;
+    border-radius: 4px;
+    padding: 0 12px;
+    height: 40px;
+    color: #064b70; 
+    background: #E3F4FC;
+}
+.ma {
+    left: 1px;
+    height: 42px;
+}
+
+
+@media only screen and (max-width: 540px) {
+    h2, h1, label, span, h3, p{
+        margin:0;
+    }
+    .left-container{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 89vw;
+    }
+    .header{
+        display : block;
+        width: 100%;
+    }
+    .left-container .header h2{
+        margin-bottom: 5px;
+        font-size: 25px;
+    }
+    .left-container .header .clear{
+        margin-top: 0;
+    }
+    .amount input, .details input, .mortgage-Type .radio-label {
+        height: 35px;
+    }
+    .mortgage-type .radio-label{
+        width: 94%;  
+        padding: 4% 3%;
+    }
+    
+    .details {
+        display: block;
+        width: 100%;
+    }
+    .details input {
+        width: 96%;
+        padding: 2%;
+    }
+    .calculate-btn {
+        width: 100%;
+        border-radius : 24px;
+        height: 50px;
+    }
+    .mt, .ma{
+        height: 50px;
+    }
+}

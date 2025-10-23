@@ -1,0 +1,41 @@
+<div class="left-container">
+    <div class="header">
+        <h2> Mortgage Calculator </h2>
+        <label class="clear" (click)="clear()">Clear All</label>
+    </div>
+    <form class="content" (ngSubmit)="calculate()">
+        <div class="amount">
+            <label class="label-basic"> Mortgage Amount</label><br>
+            <div class="helper">
+                <input type="number" placeholder="Enter Amount" [(ngModel)]="mortgageAmount" name="mortgageAmount">
+                <span class="ma">£</span>
+            </div>
+        </div>
+        <div class="details">
+            <div class="detail-left">
+                <label class="label-basic">Mortgage Term</label><br>
+                <div class="helper">
+                    <input type="number" placeholder="Years" [(ngModel)]="mortgageTerm" name="mortgageTerm" required>
+                    <span class="mt">years</span>
+                </div>
+            </div>
+            <div class="details-right">
+                <label class="label-basic">Interest Rate</label><br>
+                <div class="helper">
+                    <input type="number" placeholder="Percentage" [(ngModel)]="interestRate" name="interestRate" required>
+                    <span class="mt">%</span>
+                </div>
+            </div>
+        </div>
+        <div class="mortgage-type"> 
+            <label class="label-basic">Mortgage Type</label><br>
+            <label for="repay" class="radio-label no">
+                <input type="radio" id="repay" name="type" [(ngModel)]="mortgageType" value="repayment"> Repayment 
+            </label>
+            <label for="interest" class="radio-label no">
+                <input type="radio" id="interest" name="type"  name="mortgageType" [(ngModel)]="mortgageType" value="interest" > Interest Only
+            </label>
+        </div>
+        <button type="submit" class="calculate-btn"> <img src="assets/images/icon-calculator.svg" > Calculate Repayment</button>
+    </form>
+</div>

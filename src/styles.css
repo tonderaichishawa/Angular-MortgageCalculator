@@ -1,0 +1,37 @@
+/* You can add global styles to this file, and also import other style files */
+@font-face {
+    font-family: 'PlusBold';
+    src: url('../public/assets/fonts/static/PlusJakartaSans-Bold.ttf');
+}
+@font-face {
+    font-family: 'PlusMedium';
+    src: url('../public/assets/fonts/static/PlusJakartaSans-Medium.ttf');
+}
+input, select, textarea {
+    outline: none;
+    
+}
+p, label {
+    margin: 0;
+}
+body{
+    display: flex; 
+    justify-content: center;
+    align-items: center; 
+    height: 98vh;
+    background-color: #E3F4FC;
+}
+input[type=number]::-webkit-inner-spin-button, 
+input[type=number]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+@media only screen and (max-width : 540px ){
+    body{
+        display : block;
+        margin: 0;
+        height: 100%;
+    }
+
+}
